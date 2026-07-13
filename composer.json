@@ -1,0 +1,27 @@
+{
+    "name": "jarir-ahmed/manual-payment-gateway",
+    "description": "Reusable manual payment gateway package for send-money and review-based payment flows.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4 <9.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "JarirAhmed\\ManualPaymentGateway\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "JarirAhmed\\ManualPaymentGateway\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
